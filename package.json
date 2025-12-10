@@ -1,0 +1,21 @@
+{
+  "name": "trabalho-final-ppi",
+  "version": "1.0.0",
+  "description": "Sistema de Campeonato E-Sports LoL - trabalho final da disciplina PPI",
+  "main": "index.js",
+  "type": "module",
+  "scripts": 
+  {
+    "start": "node index.js",
+    "test": "echo nao tem teste ainda"
+  },
+  "keywords": ["node", "express", "session", "lol"],
+  "author": "Aluno",
+  "license": "ISC",
+  "dependencies":
+  {
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "cookie-parser": "^1.4.7"
+  }
+}
